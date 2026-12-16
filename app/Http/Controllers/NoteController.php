@@ -10,7 +10,7 @@ use Inertia\Response;
 
 class NoteController extends Controller
 {
-    public function index()
+    public function index(): Response
     {
         return Inertia::render('notes/index', [
             'notes' => Note::latest()->get(),
