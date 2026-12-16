@@ -4,9 +4,9 @@ A simple Notes CRUD practice application built with Laravel 13, Inertia.js, Reac
 
 ## Features
 
--   List notes (latest first) with search filter
--   Create, edit, and delete notes with validation and toast notifications
--   Feature tests with Pest covering create, update, and delete actions
+- List notes (latest first) with search filter
+- Create, edit, and delete notes with validation and toast notifications
+- Feature tests with Pest covering create, update, and delete actions
 
 ## Setup & Run (For Reviewers)
 
